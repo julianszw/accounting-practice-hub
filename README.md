@@ -8,11 +8,14 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-336791?logo=postgresql&logoColor=white)
 ![Drizzle ORM](https://img.shields.io/badge/Drizzle-ORM-c5f74f?logo=drizzle&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38bdf8?logo=tailwindcss&logoColor=white)
-![Version](https://img.shields.io/badge/version-3.6.0-7a2440)
+![Version](https://img.shields.io/badge/version-3.7.0-7a2440)
 
 > **Live demo:** coming soon, with mock data and a public demo account.
 
-![Kanban board of the team's work](capturas/trabajo-claro.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="capturas/recorrido-oscuro.gif">
+  <img src="capturas/recorrido-claro.gif" alt="A 20-second tour with sample data: home, the team's work board, a task opening over the page, the calendar, the client list and a client's file">
+</picture>
 
 ## Why it exists
 
@@ -47,11 +50,11 @@ An accounting firm was tracking its clients, every monthly tax filing and the wh
 
 | | |
 |---|---|
-| Commits since October 2026 | **611** |
+| Commits since October 2026 | **615** |
 | Capability specs (OpenSpec) | **84** |
 | Changes specified, built and archived | **419** |
-| Unit test files (Vitest) | **259** |
-| End-to-end suites (Playwright + axe) | **19** |
+| Unit test files (Vitest) | **260** |
+| End-to-end suites (Playwright + axe) | **20** |
 | Database migrations | **153** |
 
 <sub>Updated automatically from the private repository on every release.</sub>
