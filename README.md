@@ -10,7 +10,7 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38bdf8?logo=tailwindcss&logoColor=white)
 ![Version](https://img.shields.io/badge/version-3.7.0-7a2440)
 
-> **Live demo:** coming soon, with mock data and a public demo account.
+> **Live demo:** [accounting-practice-hub-demo.up.railway.app](https://accounting-practice-hub-demo.up.railway.app/). Sample data, one click to sign in, reset every night.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="capturas/recorrido-oscuro.gif">
@@ -50,7 +50,7 @@ An accounting firm was tracking its clients, every monthly tax filing and the wh
 
 | | |
 |---|---|
-| Commits since October 2026 | **616** |
+| Commits since October 2026 | **617** |
 | Capability specs (OpenSpec) | **84** |
 | Changes specified, built and archived | **419** |
 | Unit test files (Vitest) | **260** |
