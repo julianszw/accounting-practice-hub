@@ -28,7 +28,7 @@ export const TIPOS_DE_CAMPO = {
   codigo: { acepta: /[0-9 ]/, aviso: "El código lleva solo números." },
   "codigo-de-respaldo": { acepta: /[A-Za-z0-9 -]/, aviso: "El código de respaldo lleva solo letras, números y un guion." },
   cuit: { acepta: /[0-9 -]/, aviso: "El CUIT lleva solo números y, si hace falta, guiones." },
-  cuil: { acepta: /[0-9 -]/, aviso: "El CUIL lleva solo números y, si hace falta, guiones." },
+  cuil: { acepta: /[0-9 -]/, aviso: "El CUIL/CUIT lleva solo números y, si hace falta, guiones." },
   "codigo-de-area": { acepta: /[\d\s.()-]/, aviso: ERRORES_DE_TELEFONO.area },
   "numero-de-telefono": { acepta: /[\d\s.()-]/, aviso: ERRORES_DE_TELEFONO.numero },
   horas: { acepta: /[0-9.,]/, aviso: "Las horas llevan solo números y una coma, como 1,5." },

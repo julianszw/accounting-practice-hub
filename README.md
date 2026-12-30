@@ -8,7 +8,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-336791?logo=postgresql&logoColor=white)
 ![Drizzle ORM](https://img.shields.io/badge/Drizzle-ORM-c5f74f?logo=drizzle&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38bdf8?logo=tailwindcss&logoColor=white)
-![Version](https://img.shields.io/badge/version-3.7.1-7a2440)
+![Version](https://img.shields.io/badge/version-3.7.2-7a2440)
 
 > **Live demo:** [accounting-practice-hub-demo.up.railway.app](https://accounting-practice-hub-demo.up.railway.app/). Sample data, one click to sign in, reset every night.
 
@@ -50,10 +50,10 @@ An accounting firm was tracking its clients, every monthly tax filing and the wh
 
 | | |
 |---|---|
-| Commits since October 2026 | **619** |
-| Capability specs (OpenSpec) | **84** |
-| Changes specified, built and archived | **419** |
-| Unit test files (Vitest) | **260** |
+| Commits since October 2026 | **626** |
+| Capability specs (OpenSpec) | **85** |
+| Changes specified, built and archived | **423** |
+| Unit test files (Vitest) | **261** |
 | End-to-end suites (Playwright + axe) | **20** |
 | Database migrations | **153** |
 
