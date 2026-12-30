@@ -50,7 +50,7 @@ An accounting firm was tracking its clients, every monthly tax filing and the wh
 
 | | |
 |---|---|
-| Commits since October 2026 | **615** |
+| Commits since October 2026 | **616** |
 | Capability specs (OpenSpec) | **84** |
 | Changes specified, built and archived | **419** |
 | Unit test files (Vitest) | **260** |
@@ -93,7 +93,7 @@ The full source is private. These files are published as-is and kept in sync aut
 ## How it was built
 
 - **Spec-driven.** Every feature starts as an [OpenSpec](https://github.com/Fission-AI/OpenSpec) change (proposal, design, delta specs and tasks), gets implemented, and is archived into the living specs.
-- **AI-assisted, human-directed.** Built with Claude Code agents that follow per-area rule files. I own the architecture, the reviews and every decision.
+- **AI-assisted, human-directed.** Built with AI coding agents that follow per-area rule files. I own the architecture, the reviews and every decision.
 - **Tested.** Vitest for the pure logic; Playwright end-to-end suites against a freshly seeded database before every test, with axe accessibility checks.
 - **Accessible and localized.** Keyboard-first, axe-checked, reduced-motion aware, and written entirely in Argentine Spanish.
 
